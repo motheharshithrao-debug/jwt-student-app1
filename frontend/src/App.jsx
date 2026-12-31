@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import axios from "axios";
 import "./App.css";
  
-const API = "https://jwt-student-app1-ee1y.onrender.com";
+const API = "https://jwt-student-app1-ee1y.onrender.com/api";
 // const API = "";
  
 function App() {
